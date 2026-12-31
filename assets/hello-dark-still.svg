@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="38" viewBox="0 0 360 38"><title>Hi, I'm korwave!</title><g transform="translate(0 4) scale(2)" shape-rendering="crispEdges">
+<path fill="#433766" d="M1 1h2v1h2v1h5V2h2V1h2v4h1v6h-1v1h-2v1H3v-1H1v-1H0V5h1z"/>
+<path fill="#fff0c8" d="M2 5h11v1h1v5h-2v1H3v-1H1V6h1z"/>
+<path fill="#ee9551" d="M13 3v3h1v2h-4V7H9V4h2V3z"/>
+<path fill="#433766" d="M1 5h5v2H5v1H1z"/>
+<path fill="#28213d" d="M3 7h2v2H3zM10 7h2v2h-2zM7 9h1v1H7z"/>
+<path fill="#fc8373" d="M2 9h2v1H2zM11 9h2v1h-2z"/>
+<path fill="#e85652" d="M4 13h7v1H4zM10 14h3v1h-3z"/></g><text x="43" y="26" font-family="Consolas,monospace" font-weight="bold" font-size="19" fill="#93dafe" >Hi, I'm korwave!</text></svg>
