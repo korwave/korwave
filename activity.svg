@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="156" viewBox="0 0 398 156">
+<title>GitHub activity</title><desc>Past year</desc>
+<rect x=".5" y=".5" width="397" height="155" rx="12" fill="#f7f8ff" stroke="#dce1f4"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#282952">
+<text x="20" y="32" font-size="17" font-weight="700">GitHub activity</text>
+<text x="377" y="31" text-anchor="end" font-size="12" fill="#585d7d">Past year</text>
+<text x="20" y="92" font-weight="700" font-size="32" fill="#654cb5">147</text>
+<text x="20" y="121" font-size="14" fill="#585d7d">Contributions</text>
+<text x="156" y="92" font-weight="700" font-size="32" fill="#654cb5">34</text>
+<text x="156" y="121" font-size="14" fill="#585d7d">Active days</text>
+<text x="279" y="92" font-weight="700" font-size="32" fill="#654cb5">10</text>
+<text x="279" y="121" font-size="14" fill="#585d7d">Best streak</text>
+</g></svg>

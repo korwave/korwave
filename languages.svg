@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="156" viewBox="0 0 398 156">
+<title>Languages</title><desc>Public code · excl. forks</desc>
+<rect x=".5" y=".5" width="397" height="155" rx="12" fill="#f7f8ff" stroke="#dce1f4"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#282952">
+<text x="20" y="32" font-size="17" font-weight="700">Languages</text>
+<text x="377" y="31" text-anchor="end" font-size="12" fill="#585d7d">Public code · excl. forks</text>
+<clipPath id="bar"><rect x="20" y="56" width="358" height="12" rx="6"/></clipPath>
+<g clip-path="url(#bar)"><rect x="20.00" y="56" width="314.30" height="12" fill="#6653ba"/><rect x="334.30" y="56" width="29.28" height="12" fill="#de6259"/><rect x="363.59" y="56" width="14.41" height="12" fill="#297e8f"/></g>
+<circle cx="26" cy="96" r="5" fill="#6653ba"/>
+<text x="37" y="101" font-size="14">Python</text>
+<text x="193" y="101" font-size="14" text-anchor="end" fill="#585d7d">87.8%</text>
+<circle cx="210" cy="96" r="5" fill="#de6259"/>
+<text x="221" y="101" font-size="14">JavaScript</text>
+<text x="377" y="101" font-size="14" text-anchor="end" fill="#585d7d">8.2%</text>
+<circle cx="26" cy="125" r="5" fill="#297e8f"/>
+<text x="37" y="130" font-size="14">PowerShell</text>
+<text x="193" y="130" font-size="14" text-anchor="end" fill="#585d7d">4.0%</text>
+</g></svg>
