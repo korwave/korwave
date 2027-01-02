@@ -440,6 +440,7 @@
 <rect x="833" y="65" width="13" height="13" rx="3" fill="#e8ebf6"/>
 <rect x="833" y="65" width="13" height="13" rx="3" fill="#bdb3ee" style="animation:bite8 23.38s linear -1.12s infinite"/>
 <rect x="833" y="81" width="13" height="13" rx="3" fill="#e8ebf6"/>
+<rect x="833" y="97" width="13" height="13" rx="3" fill="#e8ebf6"/>
 <g class="s" style="animation-delay:-0.28s">
 <rect x="-4" y="-4" width="8" height="8" rx="4" fill="#f9684c" opacity="0.55"/>
 </g>
